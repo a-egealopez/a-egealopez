@@ -1,15 +1,33 @@
-# 👋 ¡Hola! Soy Alejandro Egea López  
+# 👋 Hi, I’m Alejandro Egea López
 
-🎓 Estudiante de **DTIE Matemáticas e Ingeniería Informática**.  
-💻 Actualmente explorando el mundo de la **IA Generativa, VAE y LDMs**, trabajando en proyectos para mejorar mis habilidades.  
-🚀 Apasionado por la lógica, la eficiencia en el código y el aprendizaje continuo.  
+🎓 Final-year student in a **Double Degree in Mathematics and Computer Science**.  
+💻 Strong interest in **software engineering, algorithms, and data-driven systems**, with a growing focus on **Generative AI, Variational Autoencoders (VAEs), and Latent Diffusion Models (LDMs)**.  
+🚀 Passionate about logical reasoning, efficient code, and building robust solutions through continuous learning.
 
-## 🛠️ Tecnologías y herramientas  
-- **Lenguajes**: Java, Python, C++, Haskell
-- **Bases de datos**: SQL, H2
-- **Otras herramientas**: MATLAB/Octave, Xpress, LaTeX
+---
 
-## 📫 Contacto  
-📧 alej.egealopez@gmail.com  
+## 🛠️ Technologies & Tools
 
-¡Siempre abierto a aprender y colaborar en nuevos proyectos! 🚀
+- **Programming Languages:** Python, Java, C++, Haskell  
+- **Data & Databases:** SQL, H2  
+- **Tools & Frameworks:** Git, MATLAB/Octave, Xpress, LaTeX  
+
+---
+
+## 🔍 Areas of Interest
+
+- Algorithms and optimisation  
+- Backend and data-oriented development  
+- Applied mathematics in software systems  
+- Generative models and representation learning  
+
+---
+
+## 📫 Contact
+
+📧 Email: alej.egealopez@gmail.com  
+🔗 Linkedin: https://www.linkedin.com/in/alejandro-egea-l%C3%B3pez-885255359/
+
+---
+
+I’m always open to learning, collaborating on technical projects, and exploring challenging problems at the intersection of mathematics and computer science.
